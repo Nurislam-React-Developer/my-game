@@ -1,9 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Angry Birds Game</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="game-container">
+      <div class="header">
+        <h1>Angry Birds</h1>
+        <div class="score">Очки: <span id="score">0</span></div>
+        <button id="resetBtn">Начать заново</button>
+      </div>
+й
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+      <div class="controls">
+        <p>Нажми и потяни птицу назад от рогатки, затем отпусти.</p>
+        <p>Попробуй сбить конструкции, как в настоящей игре!</p>
+      </div>
+    </div>
+
+    <script src="js/game.js"></script>
+  </body>
 </html>
